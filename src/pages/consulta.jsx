@@ -1,0 +1,27 @@
+const Consulta = () => {
+    return (
+        <>
+            <div className="flex justify-center">
+                <input type="text" placeholder="Pesquisar..."
+                 className="bg-input-bg h-10 w-60 pl-5 rounded-md"
+                />
+            </div>
+            <div className="text-[1.5rem] flex flex-col gap-6 items-center py-6">
+                <div className="flex justify-center items-center w-90 h-14 rounded-md bg-surface-field text-action-indigo">Categoria</div>
+                <div className="flex justify-center items-center w-90 h-14 rounded-md bg-surface-field text-action-indigo">Categoria</div>
+                <div className="flex justify-center items-center w-90 h-14 rounded-md bg-surface-field text-action-indigo">Categoria</div>
+            </div>
+            <div className="flex flex-col items-center">
+                <div className="w-90">
+                <p>Produtos Recentes</p>
+                </div>
+                <div className="flex gap-6 py-5"> 
+                    <div className="w-45 rounded-md h-50 bg-surface-field"></div>
+                    <div className="w-45 rounded-md h-50 bg-surface-field"></div>
+                </div>
+            </div>
+        </>
+    );
+}
+
+export default Consulta;

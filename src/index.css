@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas-bg: #1c1d1c;
+  --color-input-bg: #191B21;
+  --color-screen-bg: #232530;
+  --color-card-bg: #18191e;
+  --color-surface-field: #2c2e3b;
+
+  --color-ink-primary: #f4f5f7;
+  --color-ink-muted: #b8bcc8;
+  --color-secondary-button: #7D8B80;
+
+  --color-action-indigo: #8489F3;
+  --color-action-sky: #1aa3f5;
+  --color-action-sky-muted: #5B94B7;
+  --color-status-ok: #32d657;
+  --color-status-soon: #99cc33;
+  --color-status-crit: #d9534f;
+  --color-nav-active-red: #c9141c;
+}
