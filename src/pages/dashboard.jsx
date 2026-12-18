@@ -1,6 +1,6 @@
 const Dashboard = () => {
     return ( 
-    <div className="flex items-center flex-col gap-5 text-ink-muted">
+    <div className="flex items-center flex-col gap-5 text-ink-muted pt-2">
         <div className="w-90 h-52 bg-card-bg rounded-lg flex flex-col justify-center gap-3 text-[1.7rem] pl-3">
             <div className="flex gap-3">
                 <p className="font-bold rounded-md bg-status-crit w-23 h-11 bg-black flex justify-center text-ink-primary">25</p>

@@ -1,9 +1,9 @@
-import ProductFormModal from "../components/ProductFormModal";
+import EscolhaRapida from "../components/EscolhaRapida";
 
 const Operar = () => {
     return ( 
     <div>
-       <ProductFormModal/>
+       <EscolhaRapida/>
     </div>
     );
 }

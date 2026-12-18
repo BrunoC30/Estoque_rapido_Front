@@ -151,7 +151,7 @@ export default function BarcodeScanner({ onDetected, onClose }) {
 
       <div
         id={readerId}
-        className="relative min-h-64 w-full overflow-hidden rounded-lg bg-black [&_video]:h-full [&_video]:w-full [&_video]:object-contain"
+        className="relative h-90 w-full overflow-hidden rounded-lg bg-black [&_video]:h-full [&_video]:w-full [&_video]:object-contain"
         aria-label="Imagem ao vivo da câmera para leitura do código de barras"
       />
 

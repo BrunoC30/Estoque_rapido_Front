@@ -1,7 +1,7 @@
 const Consulta = () => {
     return (
         <>
-            <div className="flex justify-center">
+            <div className="flex justify-center pt-2">
                 <input type="text" placeholder="Pesquisar..."
                  className="bg-input-bg h-10 w-60 pl-5 rounded-md"
                 />
