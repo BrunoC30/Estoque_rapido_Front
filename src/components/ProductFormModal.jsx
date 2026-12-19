@@ -3,7 +3,7 @@ import BarcodeScanner from './BarcodeScanner';
 import {CameraOff} from "lucide-react"
 
 
-export default function ProductFormModal({respostaFilho}) {
+export default function ProductFormModal({respostaFilho,checarCadastro}) {
   const [barcode, setBarcode] = useState('');
   const [isScanning, setIsScanning] = useState(false);
   const [wasScanned, setWasScanned] = useState(false);
@@ -13,8 +13,19 @@ export default function ProductFormModal({respostaFilho}) {
     setWasScanned(true);
     setIsScanning(false);
     respostaFilho('formulario');
+    checarCadastro(code);
     //aqui vai ter uma lógica para checar se existe no estoque 
   };
+
+  const codigoManual = ()=>{
+      if(barcode==''){
+        setIsScanning((scanning) => !scanning)
+      }else{
+        setWasScanned(true)
+        respostaFilho('formulario');
+        checarCadastro(barcode)
+      }
+  }
 
   return (
     <div className="space-y-3">
@@ -52,7 +63,7 @@ export default function ProductFormModal({respostaFilho}) {
         <div className='flex justify-center'>
               <button
           type="button"
-          onClick={() =>{ setIsScanning((scanning) => !scanning)}}
+          onClick={codigoManual}
           aria-expanded={isScanning}
           className="rounded-lg bg-emerald-600 px-4 py-2 text-sm font-medium text-white hover:bg-emerald-500"
         >

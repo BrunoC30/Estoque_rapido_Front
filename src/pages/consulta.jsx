@@ -16,8 +16,8 @@ const Consulta = () => {
                 <p>Produtos Recentes</p>
                 </div>
                 <div className="flex gap-6 py-5"> 
-                    <div className="w-45 rounded-md h-50 bg-surface-field"></div>
-                    <div className="w-45 rounded-md h-50 bg-surface-field"></div>
+                    <div className="w-40 rounded-md h-50 bg-surface-field"></div>
+                    <div className="w-40 rounded-md h-50 bg-surface-field"></div>
                 </div>
             </div>
         </>
