@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Camera, RotateCcw } from "lucide-react";
 
-export function CapturarImagem() {
+export function CapturarImagem({ onImageChange }) {
   const [previewUrl, setPreviewUrl] = useState(null);
 
   useEffect(() => {
@@ -16,11 +16,13 @@ export function CapturarImagem() {
 
     if (previewUrl) URL.revokeObjectURL(previewUrl);
     setPreviewUrl(URL.createObjectURL(file));
+    onImageChange(file);
   }
 
   function limpar() {
     if (previewUrl) URL.revokeObjectURL(previewUrl);
     setPreviewUrl(null);
+    onImageChange(null);
   }
 
   return (
