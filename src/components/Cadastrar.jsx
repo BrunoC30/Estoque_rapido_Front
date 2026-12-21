@@ -1,11 +1,12 @@
 import { CapturarImagem } from "./CapturarImagem";
 import { useState } from "react";
+import { CATEGORIAS } from "../constants/categorias";
 const API_BASE_URL = import.meta.env.VITE_API_URL || "/api";
 
 const Cadastrar = ({ codigo, onCadastrado }) => {
     const [codigoEditavel, setCodigoEditavel] = useState(codigo);
     const [nome, setNome] = useState("");
-    const [categoria, setCategoria] = useState("Categoria");
+    const [categoria, setCategoria] = useState(CATEGORIAS[0]);
     const [valor, setValor] = useState("");
     const [imagem, setImagem] = useState(null);
     const [enviando, setEnviando] = useState(false);
@@ -60,10 +61,12 @@ const Cadastrar = ({ codigo, onCadastrado }) => {
                     <div className="flex gap-4 flex-col items-center py-3">
                         <CapturarImagem onImageChange={setImagem} />
                         <div className="flex w-67">
-                            <select name="category" id="category" value={categoria} onChange={(e) => setCategoria(e.target.value)} className="bg-action-indigo px-4 py-1 rounded-md">
-                                <option value="Categoria">Categoria</option>
-                                <option value="Categoria">Categoria</option>
-                                <option value="Categoria">Categoria</option>
+                            <select name="category" id="category" value={categoria} onChange={(e) => setCategoria(e.target.value)} required className="bg-action-indigo px-4 py-1 rounded-md">
+                                {CATEGORIAS.map((categoriaOpcao) => (
+                                    <option key={categoriaOpcao} value={categoriaOpcao}>
+                                        {categoriaOpcao}
+                                    </option>
+                                ))}
                             </select>
                         </div>
                     </div>
