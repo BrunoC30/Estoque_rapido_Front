@@ -24,7 +24,7 @@
 
  ela permite detectar códigos de barra automaticamente ou digitar o código manualmente
 
- ![Operar](./dist/screenshots/Operar.jpg)
+ ![Operar](./screenshots/Operar.jpg)
 
 
  ## 2. Tela de Metricas
@@ -38,14 +38,14 @@
 
 - **Histórico mensal:** Inicialmente mostra quantas unidades gerais entraram/sairam, mas expande um histórico completo de cada movimentação de lote ao longo do mês
 
- ![Dash](./dist/screenshots/dash.jpg)
+ ![Dash](./screenshots/dash.jpg)
 
  ## 3. Tela de Catalogo
 
 Esta tela permite você explorar a própria variedade de produtos que o usuário ira criar, além de permitir um atalho de gerenciar os lotes
 
 
- ![Consulta](./dist/screenshots/Consulta.jpg)
+ ![Consulta](./screenshots/Consulta.jpg)
 
 
 # Conclusão
