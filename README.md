@@ -1,19 +1,53 @@
-# React + Vite
+# Estoque rapido (Front)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Nome:** Bruno Carvalho
 
-Currently, two official plugins are available:
+**Data de finalização:** 21/12/2026
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Acesso:** [Clique aqui](https://estoque-rapido-front.vercel.app/)
 
-## React Compiler
+**Sobre:** Este projeto aborda a amenização de 2 problemas centrais, sendo eles ``Desvalorização do trabalho`` e ``Desperdício de pereciveis``.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+ O projeto se consiste em um estoque digital simples e inteligente, trazendo as informações na palma da sua mão, a seguir estará a documentação relacionada ao desenvolvimento da interface do ``Estoque Rápido`` 
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+ # Tecnologias
+ - React
+ - Tailwind
+ - Html
+ - React-Router-Dom
+ - Lucide-React
+ 
+ # Fluxo do projeto
 
-## Expanding the ESLint configuration
+ ## 1. Tela de Operação
+ Aqui é o núcleo do projeto, pois permite usar a camera do aparelho como ferramenta do trabalho, podendo ``cadastar`` produtos  ``adicionar/remover`` do estoque com formulários simples e pensados na praticidade
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+ ela permite detectar códigos de barra automaticamente ou digitar o código manualmente
+
+ ![Operar](./dist/screenshots/Operar.jpg)
+
+
+ ## 2. Tela de Metricas
+ Tela resposável por gerar insights, referente ao dados acumulados no estoque, ele conta com as seguintes informações
+
+- **Semaforo de validade:** ilustra e separa lotes em relação à data de vencimento
+
+- **Total:** Conta todos os Produtos presentes no estoque
+
+- **Estoque baixo:** Agrupa todos os tipos de produto que estão com estão com a quantidade a baixo do estoque minimo (5 unidade)
+
+- **Histórico mensal:** Inicialmente mostra quantas unidades gerais entraram/sairam, mas expande um histórico completo de cada movimentação de lote ao longo do mês
+
+ ![Dash](./dist/screenshots/dash.jpg)
+
+ ## 3. Tela de Catalogo
+
+Esta tela permite você explorar a própria variedade de produtos que o usuário ira criar, além de permitir um atalho de gerenciar os lotes
+
+
+ ![Consulta](./dist/screenshots/Consulta.jpg)
+
+
+# Conclusão
+
+Este projeto foi desafiador, porém teve êxito seu propósito central, ele está 100% integrado ao repositório de [Back end](https://github.com/BrunoC30/estoque_rapido_back)
